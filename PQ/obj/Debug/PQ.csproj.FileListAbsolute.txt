@@ -1,0 +1,11 @@
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\bin\Debug\PQ.exe.config
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\bin\Debug\PQ.exe
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\bin\Debug\PQ.pdb
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.csproj.AssemblyReference.cache
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.Form1.resources
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.Form2.resources
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.Properties.Resources.resources
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.csproj.GenerateResource.cache
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.csproj.CoreCompileInputs.cache
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.exe
+C:\Users\PNY GTX 1060\Desktop\PQ\PQ\obj\Debug\PQ.pdb
